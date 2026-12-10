@@ -1,0 +1,35 @@
+:root{--paper:#efddb6;--card:#fff9ec;--ink:#2b1d14;--mirchi:#b3261e;--haldi:#f2b705;--patta:#2f5d3a;--line:#c9ad7a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Hind Vadodara",system-ui,sans-serif}
+header,main,footer{max-width:1180px;margin:auto;padding:0 5%}
+header{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+a{color:inherit}:focus-visible{outline:3px solid var(--patta);outline-offset:2px}
+.brand,h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400}
+.brand{font-size:30px;line-height:1;text-decoration:none}.brand b{font-weight:400;color:var(--mirchi)}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;font-weight:600;padding:6px 14px;border-radius:99px}
+nav a:hover{background:#2b1d1414}nav [aria-current]{background:var(--ink);color:var(--paper)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:5%;padding:32px 0 72px}
+.label{display:inline-block;font-weight:600;font-size:16px;color:var(--patta)}
+h1{font-size:clamp(52px,7.4vw,108px);line-height:.92;letter-spacing:-.02em;margin:12px 0 22px}h1 i{font-style:normal}
+h2{font-size:clamp(36px,4.6vw,60px);line-height:1.05;margin:6px 0 34px}h3{font-size:30px;line-height:1.1;margin:0}
+p{max-width:34em}
+.button{display:inline-block;background:var(--mirchi);color:#fff;text-decoration:none;padding:12px 24px;border-radius:4px;font-weight:600;margin-top:12px;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.art{width:100%;display:block;aspect-ratio:9/8;height:auto;background:var(--haldi);border-radius:50%;box-shadow:0 0 0 14px var(--card),0 0 0 16px var(--line)}
+.menu,.story{padding:48px 0;border-top:2px dashed var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px;padding-top:12px}
+/* Snack cards are cut like crimped packets */
+article{position:relative;background:var(--card);padding:30px 24px 26px;border-bottom:8px solid var(--haldi)}
+article::before{content:"";position:absolute;left:0;right:0;top:-9px;height:10px;background:conic-gradient(from 135deg at 50% 0,var(--card) 90deg,#0000 0) 0 0/18px 100%}
+article:nth-child(2){border-color:var(--mirchi)}article:nth-child(3){border-color:var(--patta)}
+article p{margin:8px 0}
+footer{padding:24px 5%;border-top:2px dashed var(--line);font-size:15px}
+.page{padding-top:40px;padding-bottom:64px}.page h1{font-size:clamp(48px,6vw,84px)}.page h2{font-size:34px;margin:0 0 6px}
+.price{font-weight:600;font-size:20px;color:var(--mirchi)}
+.page article a:not(.button){font-weight:600;text-underline-offset:4px}
+.details{position:relative;margin-top:28px;padding:28px;background:var(--card);border-left:8px solid var(--haldi);scroll-margin-top:20px}
+.details:nth-of-type(2){border-color:var(--mirchi)}.details:nth-of-type(3){border-color:var(--patta)}
+.details:target{box-shadow:6px 6px 0 var(--ink)}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{gap:36px;padding:20px 0 48px}.art{max-width:420px;margin:auto}}
+@media(max-width:570px){header{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}.brand{font-size:26px}nav a{padding:5px 10px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}

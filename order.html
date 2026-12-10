@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Order · Nimki Kitchen</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;600&family=Rozha+One&display=swap"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="checkout.css"></head><body><header><a class="brand" href="index.html">Nimki <b>Kitchen</b></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="details.html">Details</a><a href="order.html" aria-current="page">Order</a></nav></header>
+<main class="checkout">
+<p class="crumb"><a href="menu.html">Snack menu</a> / Checkout</p>
+<h1>Your order</h1>
+<form>
+<div class="checkout-items">
+<section class="panel">
+<h2>Order items</h2>
+<div class="product"><div class="packet" aria-hidden="true"><small>NIMKI</small><b>Kitchen</b><i>Homemade snacks</i></div>
+<div><label for="snack">Choose your snack</label><select id="snack" required>
+<option value="">Select a snack</option>
+<option value="chips" data-price="65">Banana chips</option>
+<option value="mathri" data-price="80">Masala mathri</option>
+<option value="chivda" data-price="70">Poha chivda</option>
+</select><p id="product-price">Select an item to see pack options.</p></div></div>
+<fieldset id="sizes" hidden><legend>Pack size</legend><div class="sizes"><label><input type="radio" name="weight" value="200" required><span>200 g</span></label><label><input type="radio" name="weight" value="500" required><span>500 g</span></label><label><input type="radio" name="weight" value="1000" required><span>1 kg</span></label><label><input type="radio" name="weight" value="2000" required><span>2 kg</span></label></div></fieldset>
+<div id="amount" hidden><label for="quantity">Quantity</label><div class="stepper"><button type="button" id="minus" aria-label="Remove one pack">−</button><input type="number" id="quantity" value="1" min="1" max="99" required><button id="plus" type="button" aria-label="Add one pack">+</button></div></div>
+</section>
+<section class="panel customer">
+<h2>Customer details</h2>
+<label>Full name<input id="customer-name" autocomplete="name" required></label>
+<label>Phone number<input id="phone" type="tel" autocomplete="tel" required></label>
+<label>Delivery address<textarea id="address" autocomplete="street-address" rows="2" placeholder="House or flat, street and area" required></textarea></label>
+<label>City<input id="city" autocomplete="address-level2" required></label>
+<label>PIN code<input id="pin" inputmode="numeric" autocomplete="postal-code" pattern="[1-9][0-9]{5}" maxlength="6" title="Enter a six-digit Indian PIN code" required></label>
+</section></div>
+<aside class="panel bill"><h2>Price details</h2>
+<dl><dt>Price per pack</dt><dd id="unit">—</dd><dt>Packs</dt><dd id="count">—</dd><dt>Total weight</dt><dd id="mass">—</dd></dl>
+<div class="total"><strong>Order total</strong><output id="total">—</output></div>
+<button class="buy" type="submit" disabled>Review order</button>
+<small>Demo checkout · No payment required</small></aside>
+</form>
+<dialog aria-labelledby="review-heading"><h2 id="review-heading">Review your order</h2><p id="line"></p><p><strong id="final-price"></strong></p><h3>Delivery details</h3><p id="delivery-review"></p><p>This is a preview. No order is sent.</p><form method="dialog"><button class="buy">Back to order</button></form></dialog>
+</main><footer>Nimki Kitchen · Demo storefront</footer><script src="order.js"></script></body></html>
