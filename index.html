@@ -10,7 +10,13 @@
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Mitti &amp; Munch" />
     <meta property="og:description" content="Small-batch, homemade Indian snacks made for teatime." />
-    <meta property="og:image" content="https://images.unsplash.com/photo-1601050690597-df0568f70950?fit=crop&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=85" />
+    <meta property="og:url" content="https://namkin-kitchen.vercel.app/" />
+    <meta property="og:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Golden Indian snacks from the Mitti and Munch homepage" />
+    <meta name="twitter:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#f8f5ed" />
     <title>Mitti &amp; Munch — A little homemade happiness</title>
@@ -31,7 +37,7 @@
     </div>
 
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Mitti and Munch home">
+      <a class="brand" href="index.html" aria-label="Mitti and Munch home">
         <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
         <span class="brand__name">mitti <i>&amp;</i> munch</span>
       </a>
@@ -39,10 +45,10 @@
         <span></span><span></span><span class="sr-only">Toggle navigation</span>
       </button>
       <nav class="nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#snacks">Our snacks</a>
-        <a href="#story">Our story</a>
-        <a href="#goodness">The good stuff</a>
-        <a class="nav__order" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+        <a href="snacks.html">Our snacks</a>
+        <a href="goodness.html">The good stuff</a>
+        <a href="order.html">Order</a>
+        <a class="nav__order" href="contact.html">Say hello <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
@@ -56,8 +62,7 @@
             Handcrafted in small batches, just like home.
           </p>
           <div class="hero__actions">
-            <a class="button button--primary" href="#snacks">Find your favourite <span>↓</span></a>
-            <a class="text-link" href="#story">A note from our kitchen <span>↗</span></a>
+            <a class="button button--primary" href="snacks.html">Find your favourite <span>→</span></a>
           </div>
           <div class="hero__promise">
             <span class="promise-icon" aria-hidden="true">⌂</span>
@@ -84,123 +89,13 @@
         <div class="hero__bottom">
           <span>FRESH FROM OUR HOME KITCHEN</span>
           <span class="hero__bottom-center">A little bite of home, wherever you are</span>
-          <a href="#snacks">SCROLL TO EXPLORE <span>↓</span></a>
+          <a href="snacks.html">EXPLORE OUR SNACKS <span>→</span></a>
         </div>
-      </section>
-
-      <section class="snacks section" id="snacks">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow"><span></span> THE SNACK SHELF</p>
-            <h2>Meet your new <em>favourites.</em></h2>
-          </div>
-          <p class="section-heading__note">A small menu, made fresh and<br />packed by hand in our kitchen.</p>
-        </div>
-
-        <div class="product-grid">
-          <article class="product-card">
-            <div class="product-card__image product-card__image--mathri">
-              <img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Golden savoury bites served with chutney" loading="lazy" />
-              <span class="product-tag">A TEA-TIME CLASSIC</span>
-              <button class="add-button" type="button" data-product="Masala Mathri" aria-label="Add Masala Mathri to your basket">+</button>
-            </div>
-            <div class="product-card__details">
-              <div><h3>Masala Mathri</h3><p>Flaky, savoury &amp; just the right amount of spice.</p></div>
-              <span class="product-weight">200 g</span>
-            </div>
-            <div class="product-card__bottom"><span class="product-price">₹180 <small>/ pack</small></span><button class="product-order" type="button" data-product="Masala Mathri">Add to basket <span>↗</span></button></div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-card__image product-card__image--chikki">
-              <img src="https://images.unsplash.com/photo-1581441363689-1f3c3c414635?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Peanuts and jaggery for a sweet homemade treat" loading="lazy" />
-              <span class="product-tag">SWEET &amp; NOSTALGIC</span>
-              <button class="add-button" type="button" data-product="Peanut Jaggery Chikki" aria-label="Add Peanut Jaggery Chikki to your basket">+</button>
-            </div>
-            <div class="product-card__details">
-              <div><h3>Peanut Jaggery Chikki</h3><p>Crunchy roasted peanuts hugged by golden jaggery.</p></div>
-              <span class="product-weight">150 g</span>
-            </div>
-            <div class="product-card__bottom"><span class="product-price">₹160 <small>/ pack</small></span><button class="product-order" type="button" data-product="Peanut Jaggery Chikki">Add to basket <span>↗</span></button></div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-card__image product-card__image--makhana">
-              <img src="https://images.unsplash.com/photo-1599490659213-e2b9527bd087?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="A bowl of crunchy, lightly seasoned snacks" loading="lazy" />
-              <span class="product-tag">LIGHT &amp; CRUNCHY</span>
-              <button class="add-button" type="button" data-product="Masala Makhana" aria-label="Add Masala Makhana to your basket">+</button>
-            </div>
-            <div class="product-card__details">
-              <div><h3>Masala Makhana</h3><p>Light, crunchy fox nuts with a gentle masala kick.</p></div>
-              <span class="product-weight">100 g</span>
-            </div>
-            <div class="product-card__bottom"><span class="product-price">₹220 <small>/ pack</small></span><button class="product-order" type="button" data-product="Masala Makhana">Add to basket <span>↗</span></button></div>
-          </article>
-        </div>
-        <p class="basket-status" id="basket-status" role="status" aria-live="polite"></p>
-        <p class="snacks-footnote">Small batches mean we sometimes sell out. Get in touch to check what’s fresh today. <a href="#contact">Ask us <span>↗</span></a></p>
-      </section>
-
-      <section class="story" id="story">
-        <div class="story__image">
-          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="A bright, welcoming home kitchen" loading="lazy" />
-          <span class="story__image-caption">A little mess, a lot of love.</span>
-        </div>
-        <div class="story__copy">
-          <p class="eyebrow eyebrow--light"><span></span> A NOTE FROM OUR KITCHEN</p>
-          <h2>It started with<br />“just one <em>more.”</em></h2>
-          <p>
-            You know that feeling when the snacks come out and everyone gathers around? That’s
-            what we wanted to bottle up. So we started making our family favourites at home,
-            in little batches, with ingredients we’d happily serve to our own.
-          </p>
-          <p>
-            No factory lines, no fuss. Just familiar recipes, a warm kitchen, and something
-            lovely to share.
-          </p>
-          <a class="button button--cream" href="#contact">Come say hello <span>↗</span></a>
-          <span class="story__signature">With love, from our kitchen</span>
-        </div>
-      </section>
-
-      <section class="goodness section" id="goodness">
-        <div class="goodness__heading">
-          <p class="eyebrow"><span></span> THE GOOD STUFF</p>
-          <h2>Nothing fancy.<br /><em>Just thoughtful.</em></h2>
-        </div>
-        <div class="goodness__points">
-          <article><span class="goodness__icon" aria-hidden="true">⌂</span><div><h3>Made right here</h3><p>Every batch starts in a real home kitchen, made by hand and packed with care.</p></div></article>
-          <article><span class="goodness__icon goodness__icon--gold" aria-hidden="true">✳</span><div><h3>Ingredients we know</h3><p>Simple, familiar ingredients. We keep it honest and let the flavour do the talking.</p></div></article>
-          <article><span class="goodness__icon goodness__icon--pink" aria-hidden="true">♡</span><div><h3>Made to be shared</h3><p>For chai breaks, family visits, long trips, and all the little moments in between.</p></div></article>
-        </div>
-      </section>
-
-      <section class="contact" id="contact">
-        <div class="contact__copy">
-          <p class="eyebrow eyebrow--light"><span></span> WE’D LOVE TO HEAR FROM YOU</p>
-          <h2>Shall we put<br />the kettle <em>on?</em></h2>
-          <p>Ask what’s fresh, place an order, or just tell us what you think. There’s a real person on the other end.</p>
-          <div class="contact__details">
-            <div><span class="contact__detail-icon" aria-hidden="true">✉</span><span><small>DROP US A NOTE</small><strong>hello@mittiandmunch.in</strong></span></div>
-            <div><span class="contact__detail-icon" aria-hidden="true">⌖</span><span><small>MADE WITH LOVE IN</small><strong>Your neighbourhood, India</strong></span></div>
-          </div>
-        </div>
-        <form class="contact-form" id="contact-form">
-          <label for="name">Your name</label>
-          <input id="name" name="name" type="text" placeholder="What should we call you?" required />
-          <label for="email">Email or phone</label>
-          <input id="email" name="contact" type="text" placeholder="Where can we reach you?" required />
-          <label for="message">What’s on your mind?</label>
-          <textarea id="message" name="message" rows="3" placeholder="I’d love to know what’s fresh..." required></textarea>
-          <button class="button button--cream contact-form__submit" type="submit">Send a little note <span>↗</span></button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          <p class="form-note">This demo form shows a confirmation here. Connect it to your inbox before going live.</p>
-        </form>
       </section>
     </main>
 
     <footer class="footer">
-      <a class="brand brand--footer" href="#home">
+      <a class="brand brand--footer" href="index.html">
         <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
         <span class="brand__name">mitti <i>&amp;</i> munch</span>
       </a>

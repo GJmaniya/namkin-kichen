@@ -1,3 +1,9 @@
+// Keep links shared before the sections moved to their own pages working.
+const previousSection = window.location.hash.slice(1);
+if (document.querySelector(".hero") && ["snacks", "goodness", "contact"].includes(previousSection)) {
+  window.location.replace(previousSection + ".html");
+}
+
 const basketStatus = document.querySelector("#basket-status");
 let basketCount = 0;
 
@@ -25,7 +31,7 @@ navigation.querySelectorAll("a").forEach((link) => {
   });
 });
 
-document.querySelector("#contact-form").addEventListener("submit", (event) => {
+document.querySelector("#contact-form")?.addEventListener("submit", (event) => {
   event.preventDefault();
   const name = new FormData(event.currentTarget).get("name").trim();
   document.querySelector("#form-status").textContent = `Thanks, ${name}! Your note is ready to be connected to the business inbox.`;

@@ -1,18 +1,72 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Order · Nimki Kitchen</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;600&family=Rozha+One&display=swap"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="checkout.css"></head><body><header><a class="brand" href="index.html">Nimki <b>Kitchen</b></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="details.html">Details</a><a href="order.html" aria-current="page">Order</a></nav></header>
-<main class="checkout">
-<p class="crumb"><a href="menu.html">Snack menu</a> / Checkout</p>
-<h1>Your order</h1>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Small-batch, homemade Indian snacks made for teatime."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Order · Mitti &amp; Munch" />
+    <meta property="og:description" content="Small-batch, homemade Indian snacks made for teatime." />
+    <meta property="og:url" content="https://namkin-kitchen.vercel.app/order.html" />
+    <meta property="og:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Golden Indian snacks from the Mitti and Munch homepage" />
+    <meta name="twitter:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f8f5ed" />
+    <title>Order · Mitti &amp; Munch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="checkout.css" />
+    <script src="order.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement__sparkle" aria-hidden="true">✳</span>
+      Made in small batches, packed with a whole lot of love
+      <span class="announcement__sparkle" aria-hidden="true">✳</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Mitti and Munch home">
+        <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
+        <span class="brand__name">mitti <i>&amp;</i> munch</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="snacks.html">Our snacks</a>
+        <a href="goodness.html">The good stuff</a>
+        <a href="order.html" aria-current="page">Order</a>
+        <a class="nav__order" href="contact.html">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="checkout">
+<p class="eyebrow"><span></span> CHECKOUT</p>
+<h1>Your <em>order.</em></h1>
 <form>
 <div class="checkout-items">
 <section class="panel">
 <h2>Order items</h2>
-<div class="product"><div class="packet" aria-hidden="true"><small>NIMKI</small><b>Kitchen</b><i>Homemade snacks</i></div>
-<div><label for="snack">Choose your snack</label><select id="snack" required>
+<div class="product"><label for="snack">Choose your snack</label><select id="snack" required>
 <option value="">Select a snack</option>
 <option value="chips" data-price="65">Banana chips</option>
-<option value="mathri" data-price="80">Masala mathri</option>
-<option value="chivda" data-price="70">Poha chivda</option>
-</select><p id="product-price">Select an item to see pack options.</p></div></div>
+<option value="potato-chips" data-price="80">Potato chips</option>
+<option value="aalu-sev" data-price="70">Aalu sev</option>
+</select><p id="product-price">Select an item to see pack options.</p></div>
 <fieldset id="sizes" hidden><legend>Pack size</legend><div class="sizes"><label><input type="radio" name="weight" value="200" required><span>200 g</span></label><label><input type="radio" name="weight" value="500" required><span>500 g</span></label><label><input type="radio" name="weight" value="1000" required><span>1 kg</span></label><label><input type="radio" name="weight" value="2000" required><span>2 kg</span></label></div></fieldset>
 <div id="amount" hidden><label for="quantity">Quantity</label><div class="stepper"><button type="button" id="minus" aria-label="Remove one pack">−</button><input type="number" id="quantity" value="1" min="1" max="99" required><button id="plus" type="button" aria-label="Add one pack">+</button></div></div>
 </section>
@@ -31,4 +85,15 @@
 <small>Demo checkout · No payment required</small></aside>
 </form>
 <dialog aria-labelledby="review-heading"><h2 id="review-heading">Review your order</h2><p id="line"></p><p><strong id="final-price"></strong></p><h3>Delivery details</h3><p id="delivery-review"></p><p>This is a preview. No order is sent.</p><form method="dialog"><button class="buy">Back to order</button></form></dialog>
-</main><footer>Nimki Kitchen · Demo storefront</footer><script src="order.js"></script></body></html>
+</main>
+
+    <footer class="footer">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
+        <span class="brand__name">mitti <i>&amp;</i> munch</span>
+      </a>
+      <span class="footer__note">A little bite of home, wherever you are.</span>
+      <span class="footer__copyright">© <span id="year"></span> Mitti &amp; Munch. Made with love.</span>
+    </footer>
+  </body>
+</html>

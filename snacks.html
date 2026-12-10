@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Small-batch, homemade Indian snacks made for teatime."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Our snacks · Mitti &amp; Munch" />
+    <meta property="og:description" content="Small-batch, homemade Indian snacks made for teatime." />
+    <meta property="og:url" content="https://namkin-kitchen.vercel.app/snacks.html" />
+    <meta property="og:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Golden Indian snacks from the Mitti and Munch homepage" />
+    <meta name="twitter:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f8f5ed" />
+    <title>Our snacks · Mitti &amp; Munch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement__sparkle" aria-hidden="true">✳</span>
+      Made in small batches, packed with a whole lot of love
+      <span class="announcement__sparkle" aria-hidden="true">✳</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Mitti and Munch home">
+        <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
+        <span class="brand__name">mitti <i>&amp;</i> munch</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="snacks.html" aria-current="page">Our snacks</a>
+        <a href="goodness.html">The good stuff</a>
+        <a href="order.html">Order</a>
+        <a class="nav__order" href="contact.html">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="snacks section" id="snacks">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> THE SNACK SHELF</p>
+            <h2>Meet your new <em>favourites.</em></h2>
+          </div>
+          <p class="section-heading__note">A small menu, made fresh and<br />packed by hand in our kitchen.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__image product-card__image--potato-chips">
+              <img src="banana_chips.png" alt="Banana chips" loading="lazy" />
+              <span class="product-tag">A TEA-TIME CLASSIC</span>
+              <button class="add-button" type="button" data-product="Banana Chips" aria-label="Add Banana Chips to your basket">+</button>
+            </div>
+            <div class="product-card__details">
+              <div><h3>Banana Chips</h3><p>Golden banana rounds with a light dusting of salt.</p></div>
+              <span class="product-weight">200 g</span>
+            </div>
+            <div class="product-card__bottom"><span class="product-price">₹65 <small>/ pack</small></span><a class="product-order" href="order.html?snack=chips" aria-label="Order Banana Chips">Order now <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image product-card__image--chikki">
+              <img src="photato_chips.png" alt="Potato chips" loading="lazy" />
+              <span class="product-tag">LIGHTLY SALTED</span>
+              <button class="add-button" type="button" data-product="Potato Chips" aria-label="Add Potato Chips to your basket">+</button>
+            </div>
+            <div class="product-card__details">
+              <div><h3>Potato Chips</h3><p>Thin potato slices with a crisp bite and a sprinkle of salt.</p></div>
+              <span class="product-weight">200 g</span>
+            </div>
+            <div class="product-card__bottom"><span class="product-price">₹80 <small>/ pack</small></span><a class="product-order" href="order.html?snack=potato-chips" aria-label="Order Potato Chips">Order now <span aria-hidden="true">↗</span></a></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image product-card__image--makhana">
+              <img src="aalusave.png" alt="Sev strands" loading="lazy" />
+              <span class="product-tag">LIGHT &amp; CRUNCHY</span>
+              <button class="add-button" type="button" data-product="Aalu Sev" aria-label="Add Aalu Sev to your basket">+</button>
+            </div>
+            <div class="product-card__details">
+              <div><h3>Aalu Sev</h3><p>Fine, crunchy potato strands with a touch of spice.</p></div>
+              <span class="product-weight">200 g</span>
+            </div>
+            <div class="product-card__bottom"><span class="product-price">₹70 <small>/ pack</small></span><a class="product-order" href="order.html?snack=aalu-sev" aria-label="Order Aalu Sev">Order now <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="basket-status" id="basket-status" role="status" aria-live="polite"></p>
+        <p class="snacks-footnote">Small batches mean we sometimes sell out. Get in touch to check what’s fresh today. <a href="contact.html">Ask us <span>↗</span></a></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
+        <span class="brand__name">mitti <i>&amp;</i> munch</span>
+      </a>
+      <span class="footer__note">A little bite of home, wherever you are.</span>
+      <span class="footer__copyright">© <span id="year"></span> Mitti &amp; Munch. Made with love.</span>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Small-batch, homemade Indian snacks made for teatime."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Say hello · Mitti &amp; Munch" />
+    <meta property="og:description" content="Small-batch, homemade Indian snacks made for teatime." />
+    <meta property="og:url" content="https://namkin-kitchen.vercel.app/contact.html" />
+    <meta property="og:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Golden Indian snacks from the Mitti and Munch homepage" />
+    <meta name="twitter:image" content="https://namkin-kitchen.vercel.app/share-preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f8f5ed" />
+    <title>Say hello · Mitti &amp; Munch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement__sparkle" aria-hidden="true">✳</span>
+      Made in small batches, packed with a whole lot of love
+      <span class="announcement__sparkle" aria-hidden="true">✳</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Mitti and Munch home">
+        <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
+        <span class="brand__name">mitti <i>&amp;</i> munch</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="snacks.html">Our snacks</a>
+        <a href="goodness.html">The good stuff</a>
+        <a href="order.html">Order</a>
+        <a class="nav__order" href="contact.html" aria-current="page">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact" id="contact">
+        <div class="contact__copy">
+          <p class="eyebrow eyebrow--light"><span></span> WE’D LOVE TO HEAR FROM YOU</p>
+          <h2>Shall we put<br />the kettle <em>on?</em></h2>
+          <p>Ask what’s fresh, place an order, or just tell us what you think. There’s a real person on the other end.</p>
+          <div class="contact__details">
+            <div><span class="contact__detail-icon" aria-hidden="true">✉</span><span><small>DROP US A NOTE</small><strong>hello@mittiandmunch.in</strong></span></div>
+            <div><span class="contact__detail-icon" aria-hidden="true">⌖</span><span><small>MADE WITH LOVE IN</small><strong>Your neighbourhood, India</strong></span></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="What should we call you?" required />
+          <label for="email">Email or phone</label>
+          <input id="email" name="contact" type="text" placeholder="Where can we reach you?" required />
+          <label for="message">What’s on your mind?</label>
+          <textarea id="message" name="message" rows="3" placeholder="I’d love to know what’s fresh..." required></textarea>
+          <button class="button button--cream contact-form__submit" type="submit">Send a little note <span>↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">This demo form shows a confirmation here. Connect it to your inbox before going live.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand__mark" aria-hidden="true">M<span>&amp;</span>M</span>
+        <span class="brand__name">mitti <i>&amp;</i> munch</span>
+      </a>
+      <span class="footer__note">A little bite of home, wherever you are.</span>
+      <span class="footer__copyright">© <span id="year"></span> Mitti &amp; Munch. Made with love.</span>
+    </footer>
+  </body>
+</html>

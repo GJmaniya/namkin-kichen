@@ -1,35 +1,48 @@
-.checkout{padding-top:24px;padding-bottom:72px}.crumb{font-size:.9rem}
-.checkout h1{font-size:clamp(2.6rem,5.4vw,4rem);margin:8px 0 28px}
+.checkout {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 76px) 7.2%;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.checkout h1 {
+  margin: 0 0 32px;
+  font: 500 clamp(44px, 4.3vw, 60px)/1.05 var(--serif);
+  letter-spacing: -.05em;
+}
+.checkout h2, .checkout h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+}
+.product select { display: block; width: 100%; margin-top: 8px; }
+.product p { margin: 8px 0 0; color: var(--muted); }
 .checkout>form{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,1fr);gap:22px;align-items:start}
 .checkout-items{display:grid;gap:22px;min-width:0}
-.panel,dialog{background:var(--card);border:0;border-radius:4px;padding:26px;color:var(--ink)}
-.checkout h2,dialog h2{font-size:1.7rem;margin:0 0 18px;padding-bottom:12px;border-bottom:2px dashed var(--line)}
-.product{display:flex;gap:22px;align-items:center}
-.packet{display:grid;align-content:center;text-align:center;background:var(--haldi);border-block:7px solid var(--mirchi);width:100px;height:128px;flex:none;transform:rotate(-4deg);box-shadow:4px 4px 0 var(--ink)}
-.packet b{font:1.6rem "Rozha One",serif}.packet i,.packet small{font-size:.75rem;font-style:normal;font-weight:600}
+.panel,dialog{background:var(--paper);border:0;border-radius:4px;padding:26px;color:var(--ink)}
+.checkout h2,dialog h2{font-size:1.7rem;margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .product label,#amount label,legend{display:block;font-weight:600}
 .product p{font-size:.95rem}
-select,.customer input,.customer textarea{font:inherit;color:inherit;background:#fff;border:2px solid var(--line);border-radius:4px;padding:9px;max-width:100%}
+select,.customer input,.customer textarea{font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:4px;padding:9px;max-width:100%}
 .checkout fieldset{border:0;padding:0;margin:24px 0 0}
 .sizes,.stepper{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
 .sizes label{position:relative}.sizes input{position:absolute;opacity:0}
-.sizes span{display:block;padding:7px 16px;border:2px solid var(--line);border-radius:99px;cursor:pointer;font-weight:600}
+.sizes span{display:block;padding:7px 16px;border:1px solid var(--line);border-radius:99px;cursor:pointer;font-weight:600}
 .sizes input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.sizes input:focus-visible+span{outline:3px solid var(--patta);outline-offset:2px}
+.sizes input:focus-visible+span{outline:3px solid var(--green);outline-offset:2px}
 #amount{margin-top:22px}
-.stepper{width:fit-content;gap:0;border:2px solid var(--ink);border-radius:4px;overflow:hidden}
+.stepper{width:fit-content;gap:0;border:1px solid var(--ink);border-radius:4px;overflow:hidden}
 .stepper button,.stepper input{background:#fff;border:0;font:inherit;font-weight:600;text-align:center;width:46px;height:42px;color:var(--ink)}
 .stepper input{appearance:textfield;-moz-appearance:textfield}.stepper input::-webkit-inner-spin-button{appearance:none}
 .stepper button:disabled{color:#b8a98f}button{cursor:pointer}
 .customer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .customer h2,.customer label:has(textarea){grid-column:1/-1}.customer h2{margin:0}
 .customer label{display:grid;gap:5px;font-weight:600}.customer input,.customer textarea{width:100%;min-width:0}.customer textarea{resize:vertical}
-.bill{position:sticky;top:16px;border-top:8px solid var(--haldi)}
+.bill{position:sticky;top:16px;border-top:3px solid var(--green)}
 .bill dl,.total{display:grid;grid-template-columns:1fr auto;gap:10px}.bill dd{margin:0;font-weight:600}
-.total{border-top:2px dashed var(--line);margin-top:16px;padding:18px 0;font-size:1.25rem}
-.buy{width:100%;background:var(--mirchi);color:#fff;padding:14px;border:0;border-radius:4px;font:600 1.05rem "Hind Vadodara",sans-serif;box-shadow:4px 4px 0 var(--ink)}
-.buy:disabled{background:#e3d4b4;color:#6b5a45;box-shadow:none;cursor:default}
+.total{border-top:1px solid var(--line);margin-top:16px;padding:18px 0;font-size:1.25rem}
+.buy{width:100%;background:var(--green);color:#fff;padding:14px;border:0;border-radius:4px;font:600 .95rem var(--sans)}
+.buy:disabled{background:#e4e7df;color:#535f51;box-shadow:none;cursor:default}
 .bill small{display:block;text-align:center;margin-top:12px}
 dialog{width:min(400px,90vw)}dialog::backdrop{background:#2b1d1499}#delivery-review{white-space:pre-line;overflow-wrap:anywhere}
-@media(max-width:760px){.checkout>form{grid-template-columns:1fr}.bill{position:static}.panel{padding:18px}.packet{width:80px;height:108px}}
+@media(max-width:760px){.checkout>form{grid-template-columns:1fr}.bill{position:static}.panel{padding:18px}}
 @media(max-width:570px){.customer{grid-template-columns:1fr}}
